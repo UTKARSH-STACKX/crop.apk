@@ -1,4 +1,4 @@
-package in.ac.knit.campusatlasdemo
+package `in`.ac.knit.campusatlasdemo
 
 import android.app.Activity
 import android.graphics.Color
