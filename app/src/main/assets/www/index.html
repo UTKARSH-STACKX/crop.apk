@@ -1,0 +1,63 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
+  <meta name="theme-color" content="#101b16" />
+  <meta name="description" content="Campus Atlas - KNIT Campus Resource Hub demo" />
+  <title>Campus Atlas · KNIT Resource Hub</title>
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body data-theme="dark">
+  <div id="app">
+    <aside class="sidebar" id="sidebar">
+      <div class="brand-lockup">
+        <div class="brand-mark"><i></i><i></i><i></i><i></i></div>
+        <div class="brand-copy"><strong>Campus<span>Atlas</span></strong><small>KNIT RESOURCE HUB</small></div>
+      </div>
+      <div class="workspace-switch"><div class="workspace-avatar">⌂</div><div><strong>KNIT Gorakhpur</strong><small>Campus workspace</small></div><span class="chevron">⌄</span></div>
+      <nav class="nav-list" aria-label="Main navigation">
+        <p class="nav-label">WORKSPACE</p>
+        <button class="nav-link active" data-page="overview"><span class="nav-icon">▦</span>Overview</button>
+        <button class="nav-link" data-page="resources"><span class="nav-icon">▤</span>Discover resources</button>
+        <button class="nav-link" data-page="bookings"><span class="nav-icon">▣</span>My bookings</button>
+        <button class="nav-link" data-page="waitlist"><span class="nav-icon">◷</span>My waitlist</button>
+        <p class="nav-label manage-label">CAMPUS</p>
+        <button class="nav-link" data-page="notifications"><span class="nav-icon">♧</span>Notifications <b class="nav-count">2</b></button>
+        <button class="nav-link" data-page="admin"><span class="nav-icon">◫</span>Admin preview</button>
+      </nav>
+      <div class="sidebar-bottom">
+        <div class="help-card"><span class="help-symbol">✦</span><div><strong>Need a hand?</strong><small>Explore the quick guide</small></div><span class="arrow">↗</span></div>
+        <div class="workspace-status"><span class="status-dot"></span> Demo workspace <small>v1.0</small></div>
+      </div>
+    </aside>
+
+    <main class="main-column">
+      <header class="topbar">
+        <div class="topbar-left"><button class="mobile-menu icon-btn" id="menuBtn" aria-label="Open menu">☰</button><div class="crumb"><span id="crumbTitle">Overview</span><i></i><small>Campus Resource Platform</small></div></div>
+        <div class="topbar-right">
+          <label class="search-box"><span>⌕</span><input id="globalSearch" placeholder="Search resources..." /><kbd>⌘ K</kbd></label>
+          <button class="icon-btn theme-toggle" id="themeBtn" aria-label="Toggle theme" title="Toggle light and dark mode">☼</button>
+          <button class="icon-btn notification-btn" data-page="notifications" aria-label="Notifications">♧<b></b></button>
+          <button class="profile-trigger" id="profileBtn"><span class="avatar">UP</span><span class="profile-meta"><strong>Utkarsh</strong><small id="roleLabel">Student</small></span><span class="chevron">⌄</span></button>
+          <div class="profile-popover" id="profilePopover"><div class="popover-heading">Switch demo role</div><button data-role="STUDENT">Student workspace</button><button data-role="FACULTY">Faculty workspace</button><button data-role="ADMIN">Admin workspace</button><div class="popover-note">Demo only. No account is created.</div></div>
+        </div>
+      </header>
+
+      <div class="demo-banner"><span class="demo-pulse"></span><strong>DEMO MODE</strong><span>Sample data is being used. No real bookings will be created.</span><button id="demoInfo">What is this?</button></div>
+      <section class="page-content" id="pageContent" aria-live="polite"></section>
+      <footer class="app-footer"><span>Campus Atlas · KNIT Gorakhpur</span><span><i class="status-dot"></i> Offline demo experience</span></footer>
+    </main>
+  </div>
+
+  <div class="toast" id="toast" role="status"></div>
+  <div class="modal-backdrop" id="modalBackdrop" hidden>
+    <section class="modal" role="dialog" aria-modal="true" aria-labelledby="modalTitle">
+      <button class="modal-close" id="modalClose" aria-label="Close">×</button>
+      <div class="modal-icon">✓</div><h2 id="modalTitle">Demo action complete</h2><p id="modalText">This is a preview. No data has been sent to a server.</p>
+      <button class="primary-btn full-btn" id="modalDone">Got it <span>→</span></button>
+    </section>
+  </div>
+  <script src="app.js"></script>
+</body>
+</html>
